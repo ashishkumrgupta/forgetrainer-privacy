@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ForgeTrainer Privacy Policy</title>
+  <meta name="description" content="Privacy policy for the ForgeTrainer iOS app by Ashish.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f5f2;
+      --fg: #1a1a1a;
+      --muted: #555;
+      --rule: #ddd8d0;
+      --accent: #1f4d3a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121412;
+        --fg: #f2f2f0;
+        --muted: #b0b0a8;
+        --rule: #2a2e2a;
+        --accent: #7dbe9a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      background: radial-gradient(1200px 600px at 10% -10%, #e8efe9 0%, transparent 55%),
+                  radial-gradient(900px 500px at 100% 0%, #efe8df 0%, transparent 50%),
+                  var(--bg);
+      color: var(--fg);
+      line-height: 1.55;
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 3rem 1.25rem 4rem;
+    }
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.35rem;
+      color: var(--accent);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin: 2rem 0 0.6rem;
+      padding-top: 0.4rem;
+      border-top: 1px solid var(--rule);
+    }
+    p, li { font-size: 1.02rem; }
+    ul { padding-left: 1.2rem; }
+    li { margin: 0.35rem 0; }
+    a { color: var(--accent); }
+    .note {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>ForgeTrainer Privacy Policy</h1>
+    <p class="meta">
+      Developer: Ashish<br>
+      Effective date: 8 December 2026 (Europe/Amsterdam)<br>
+      <span class="note">The product may also appear as NextRep; this policy applies to ForgeTrainer.</span>
+    </p>
+
+    <p>
+      This privacy policy explains what ForgeTrainer collects, what it does not collect,
+      and how your information is handled. It is written for a small MVP and aims to be
+      clear under GDPR principles (transparency, data minimisation, purpose limitation).
+    </p>
+
+    <h2>1. Account information (Firebase Auth)</h2>
+    <p>
+      When you create or sign in to an account, authentication is handled by
+      <strong>Firebase Authentication</strong>. Depending on the sign-in method you choose,
+      this may include:
+    </p>
+    <ul>
+      <li>Email address (email sign-in)</li>
+      <li>Apple Sign In identity (for example an Apple-provided email or private relay, and related Apple identity tokens processed by Firebase)</li>
+    </ul>
+    <p>
+      We do <strong>not</strong> store passwords in our own database or cloud. Password handling,
+      where applicable, is performed by Firebase Auth according to Google’s Firebase terms and privacy practices.
+    </p>
+
+    <h2>2. In-app purchases (StoreKit / Apple)</h2>
+    <p>
+      Premium purchases are processed by <strong>Apple</strong> through StoreKit / App Store billing.
+      Apple handles payment details. ForgeTrainer only receives entitlement status
+      (for example whether Premium is active, restored, expired, or refunded) so the app can unlock or lock features.
+      We do not receive or store your full payment card details.
+    </p>
+
+    <h2>3. On-device profile and training data (SwiftData)</h2>
+    <p>
+      Profile and training content you enter in the app—such as name, age or birth year (if provided),
+      motivation, habits, routines, and workouts—is stored <strong>on your device</strong> using SwiftData.
+    </p>
+    <p>
+      <strong>Today, this data is not synced to any server</strong> operated by us.
+      It remains local to your device unless and until a future version clearly offers cloud sync
+      and you choose to use it (in which case this policy will be updated).
+    </p>
+
+    <h2>4. Analytics</h2>
+    <p>
+      ForgeTrainer does <strong>not</strong> use third-party analytics SDKs beyond what is inherent to
+      <strong>Firebase Authentication</strong> and <strong>Apple StoreKit / App Store</strong> services.
+      We do not run separate product analytics, advertising trackers, or crash-reporting products in the current MVP.
+    </p>
+
+    <h2>5. What we do NOT collect</h2>
+    <ul>
+      <li>Passwords in our own database or backend</li>
+      <li>Full payment card numbers or Apple ID password</li>
+      <li>Server-side copies of your workouts, routines, habits, or profile fields (they stay on-device today)</li>
+      <li>Advertising identifiers for ad targeting</li>
+      <li>Third-party marketing or behavioural analytics beyond Firebase Auth and Apple StoreKit</li>
+      <li>Contacts, photos, microphone, or location (not used by the current MVP for these purposes)</li>
+    </ul>
+
+    <h2>6. Legal basis and your choices (GDPR-minded summary)</h2>
+    <p>
+      We process account authentication data to provide sign-in (contract / service delivery)
+      and process purchase entitlement status to deliver Premium features you buy.
+      On-device data is under your control on your device.
+    </p>
+    <p>
+      You can sign out, delete the app (which removes on-device SwiftData), manage Apple subscriptions
+      in Settings / App Store, and request account-related deletion via the contact path below.
+      Firebase Auth account deletion may also be requested through the same contact channel.
+    </p>
+
+    <h2>7. Data retention</h2>
+    <ul>
+      <li><strong>On-device data:</strong> remains until you delete it in-app or remove the app from the device.</li>
+      <li><strong>Firebase Auth account records:</strong> retained while your account exists, subject to Firebase/Google practices and any deletion request we can fulfil.</li>
+      <li><strong>Purchase entitlements:</strong> reflected from Apple; Apple retains purchase records under Apple’s policies.</li>
+    </ul>
+
+    <h2>8. Children</h2>
+    <p>
+      ForgeTrainer is not directed at children under 13 (or the minimum age required in your country).
+      Do not use the app if you are below the applicable age.
+    </p>
+
+    <h2>9. Changes</h2>
+    <p>
+      If we add cloud sync, analytics, or new data uses, we will update this policy and the effective date.
+      Material changes should be reflected before or when the new behaviour ships.
+    </p>
+
+    <h2>10. Contact</h2>
+    <p>
+      Developer: <strong>Ashish</strong>.
+      For privacy questions or account deletion requests, contact the developer via the
+      <strong>App Store listing</strong> for ForgeTrainer, or open an issue on the
+      <a href="https://github.com/ashishkumrgupta/forgetrainer-privacy">forgetrainer-privacy</a> GitHub repository.
+    </p>
+  </main>
+</body>
+</html>
